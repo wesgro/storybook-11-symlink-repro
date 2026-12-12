@@ -1,6 +1,6 @@
 # Storybook 11: `main.ts` symlink ignores `--preserve-symlinks`
 
-Minimal reproduction for [storybookjs/storybook#38254](https://github.com/storybookjs/storybook/issues/38254).
+Minimal reproduction for [storybookjs/storybook#38299](https://github.com/storybookjs/storybook/issues/38299).
 
 ## Layout
 
