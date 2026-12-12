@@ -1,0 +1,19 @@
+{
+  "name": "storybook-11-symlink-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node --preserve-symlinks node_modules/storybook/dist/bin/dispatcher.js build -c .storybook",
+    "build:env": "NODE_PRESERVE_SYMLINKS=1 storybook build -c .storybook",
+    "node-import-check": "node --preserve-symlinks --input-type=module -e \"await import('./.storybook/main.ts'); console.log('Node import through symlink: OK')\""
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@storybook/react-vite": "11.0.5",
+    "storybook": "11.0.5",
+    "vite": "^7.0.0"
+  }
+}
