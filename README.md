@@ -56,7 +56,7 @@ When Node runs with `--preserve-symlinks` or `NODE_PRESERVE_SYMLINKS=1`, Storybo
 
 ## Control
 
-Check 4 replaces the symlink with a copy of the file. With the copy, the build completes successfully. The project setup is therefore valid, and the symlink alone causes the failure.
+Check 4 replaces the symlink with a copy of the file. With the copy, the build completes successfully.
 
 ## Environment
 
