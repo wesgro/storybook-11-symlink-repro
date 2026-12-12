@@ -14,7 +14,7 @@ project/node_modules/          storybook, @storybook/react-vite, vite
 
 ## Steps
 
-Run one script. It needs bash and Node only. You do not need to change any files by hand.
+For a quick demo just run the repro script.
 
 ```bash
 ./repro.sh
